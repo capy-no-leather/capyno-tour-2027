@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>革とカピバラのCapy-no 5周年ツアー2027</title>
+<link rel="artifact-thumbnail" href="thumb.png">
+<meta name="description" content="カピバラの革小物を持って、いろんなイベントに出店します！イベントをタップすると、会場・アクセス・当日のお品書きをご確認いただけます。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="革とカピバラのCapy-no">
+<meta property="og:title" content="革とカピバラのCapy-no 5周年ツアー2027">
+<meta property="og:description" content="カピバラの革小物を持って、いろんなイベントに出店します！イベントをタップすると、会場・アクセス・当日のお品書きをご確認いただけます。">
+<meta property="og:url" content="https://capy-no-leather.github.io/capyno-tour-2027/">
+<meta property="og:image" content="https://capy-no-leather.github.io/capyno-tour-2027/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="カピバラモチーフの革小物ブランドが2027年に全国のハンドメイドイベントをめぐるツアーの案内ページ。出展が決まったイベントの日時・会場・アクセスを一覧で見られ、各イベントの詳細ページでは来場者ノベルティのLINE予約方法やお品書きを確かめ、カレンダー登録や地図を開けます。水色の空とカピバラのイラストが入ったやわらかい雰囲気のイベントスケジュール。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--sky:light-dark(#dff1fb,#0f1f2b);--ink:light-dark(#5b2b1c,#f4e7da);--sub:light-dark(#8a5a46,#c9b2a0);
+--card:light-dark(#f3e8dc,#1c2f3d);--paper:light-dark(#fffaf4,#172734);--tan:#d2b48f;--tan2:#b8946b;
+--red:light-dark(#d9362b,#ff6b5e);--line:light-dark(#e3d3c2,#2c4354);--leaf:#7cb342}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--sky);color:var(--ink);font:500 16px/1.65 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px max(5vw,16px);font-weight:700}
+header.top a{text-decoration:none}
+header.top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.1;margin:.2em 0 .3em;font-weight:900}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 .6em;font-weight:900}
+h3{margin:0;font-size:20px;line-height:1.35}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.hero p.lead{font-size:18px;margin:0 0 20px;max-width:30em}
+.art{position:relative;width:100%;aspect-ratio:1}
+.art img,.art svg{position:absolute;display:block;height:auto}
+.art .map{left:28%;top:24%;width:75%}
+.art .capy{left:0;top:25%;width:62%}
+.art .bub{left:26%;top:0;width:42%}
+.next{background:var(--paper);border-radius:28px;padding:20px 22px;box-shadow:0 6px 0 var(--line)}
+.next small{color:var(--sub);font-weight:700}
+.next .d{font-size:clamp(28px,4vw,38px);font-weight:900;line-height:1.15;margin:4px 0}
+.cd{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 14px;font-weight:900;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.on{background:var(--red);border-color:var(--red);color:#fff}
+.btn:focus-visible,a:focus-visible,.chip:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.route{background:var(--card)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chip{min-height:44px;padding:6px 16px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.month{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;padding:14px 0;border-top:2px dashed var(--line)}
+.month:first-child{border-top:0}
+.mlabel{font-size:28px;font-weight:900;line-height:1}
+.mlabel span{display:block;font-size:13px;color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.ev{display:block;background:var(--paper);border-radius:22px;padding:16px 18px;text-decoration:none;border:2px solid transparent;position:relative}
+.ev:hover{border-color:var(--tan)}
+.ev.past{opacity:.6}
+.ev .date{font-size:22px;font-weight:900;line-height:1.2}
+.ev .meta{color:var(--sub);font-size:15px;margin-top:2px}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:8px;padding:1px 8px;margin-right:6px;background:var(--card)}
+.tag.ok{background:var(--red);color:#fff}
+.tag.go{background:var(--ink);color:var(--paper)}
+.pin{position:absolute;right:14px;top:12px;width:18px;height:24px}
+.one{max-width:760px}
+.ph{display:block;width:100%;aspect-ratio:1;border-radius:12px;object-fit:cover;margin-bottom:8px}
+.ph.none{display:flex;align-items:center;justify-content:center;background:var(--paper);border:2px dashed var(--tan);color:var(--tan2);font-size:13px;font-weight:700}
+.nov .ph{aspect-ratio:4/3;margin:10px 0}
+.nov .ph.none{background:var(--card);font-size:18px}
+.nt{font-size:20px;font-weight:900;margin:0 0 6px}
+.steps{margin:14px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+.steps li{counter-increment:s;background:var(--card);border-radius:16px;padding:12px 14px 12px 52px;position:relative;display:grid;gap:8px;justify-items:start}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;display:grid;place-items:center}
+.items b{display:block}.items small{display:block;color:var(--sub)}
+.items .tag{margin:0 0 4px}
+.lim{display:block;width:100%;aspect-ratio:4/3;border-radius:18px;object-fit:cover}
+.lim.soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--card);border:3px dashed var(--tan);text-align:center;padding:16px}
+.lim.soon span{font-size:32px;font-weight:900;color:var(--tan2)}
+.lim.soon small{font-size:15px;font-weight:700}
+.gift a{text-decoration:none}
+.gift{margin:0 0 10px;background:var(--card);border-radius:14px;padding:10px 14px;font-weight:700}
+.gift::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:middle}
+.plan{background:var(--paper);border-radius:18px;padding:12px 18px;margin:0 0 8px;font-weight:700}
+.empty{background:var(--paper);border-radius:22px;padding:24px;text-align:center}
+.dhead{background:var(--card)}
+.back{font-weight:700;text-decoration:none;display:inline-flex;min-height:44px;align-items:center}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(16px,3vw,32px)}
+.box{background:var(--paper);border-radius:24px;padding:20px 22px;margin-bottom:16px}
+.box h3{margin-bottom:8px}
+dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 12px;margin:0}
+dt{color:var(--sub);font-weight:700}dd{margin:0}
+.big{font-size:clamp(30px,5vw,46px);font-weight:900;line-height:1.1;margin:6px 0}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,140px),1fr));gap:10px;margin-top:8px}
+.items a,.items div{display:block;background:var(--card);border-radius:16px;padding:12px;text-decoration:none;font-weight:700;text-align:center}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.pn a{background:var(--paper);border-radius:18px;padding:12px 16px;text-decoration:none}
+.pn a small{color:var(--sub);display:block}
+.pn a:last-child{text-align:right}
+footer{background:var(--ink);color:var(--paper)}
+footer a{font-weight:700}
+.note{font-size:13px;color:var(--sub)}
+footer .note{color:inherit;opacity:.8}
+@media(max-width:760px){.hero,.dgrid{grid-template-columns:minmax(0,1fr)}.art{max-width:440px;margin:0 auto}.month{grid-template-columns:minmax(0,1fr)}.mlabel span{display:inline;margin-left:8px}}
+@media(prefers-reduced-motion:no-preference){.ev{transition:border-color .2s}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="#">革とカピバラのCapy-no</a>
+  <nav><a href="#">ツアー一覧</a><a href="https://capyno.official.ec/">オンラインショップ</a><a href="https://www.instagram.com/capy_no_leather/">Instagram</a></nav>
+</header>
+<main id="app"></main>
+<footer class="band">
+  <div class="wrap">
+    <p style="margin:0 0 6px;font-weight:900;font-size:20px">革とカピバラのCapy-no</p>
+    <p style="margin:0 0 12px">ふとした瞬間、つい癒される。カピバラ好きのための毎日使える革小物を作っています。</p>
+    <p style="margin:0 0 12px"><a href="https://capyno.official.ec/">オンラインショップ（BASE）</a>　<a href="https://www.instagram.com/capy_no_leather/">Instagram</a></p>
+    <p class="note" style="margin:0">日程・会場は変わることがあります。最新情報はInstagramでお知らせします。</p>
+  </div>
+</footer>
+
+<script>
+{
+const SHOP='https://capyno.official.ec/';
+const LIMITED_IMG='';
+const LINE_URL='https://lin.ee/opN2xa8';
+const NOV_DEFAULT={kind:'ノベルティ',target:'来場者限定',img:'',title:'',body:'',limit:'',reserve:true,kw:''};
+const SHOW_PRICE=false;
+const ITEMS_DEFAULT=[
+ {name:'パスケース',url:'items/115994479'},{name:'コンパクト財布',url:'items/95618641'},{name:'ペンケース',url:'items/100835227'},
+ {name:'バッグチャーム'},{name:'キーホルダー'},{name:'キーケース',url:'items/93051988'}];
+const EV=[
+ {id:'sakai',area:'関西',pref:'大阪府',name:'第4回 カピバラフェスティバラ？',dates:['2027-03-06','2027-03-07'],hours:'10:00〜17:00',venue:'堺・緑のミュージアム ハーベストの丘',address:'大阪府堺市南区鉢ヶ峯寺2405-1',access:'泉ヶ丘駅のバスターミナル6番乗り場から「ハーベストの丘」行き南海バスで約20分',status:'決定',capy:true,nov:{kw:'カピフェスノベルティ予約'}},
+ {id:'okazaki',area:'東海',pref:'愛知県',name:'カピパラダイス2027',dates:['2027-03-20'],hours:'時間未定',venue:'岡崎市動物総合センター Animo',address:'愛知県岡崎市欠町字大山田1番地',status:'決定',capy:true,nov:{kw:'カピパラダイスノベルティ予約'}}
+];
+const ST={'決定':['出展決定','ok']};
+const CF=EV;
+const PLAN=['札幌','名古屋','神戸','横浜','小倉','岡山','東京','大阪'];
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const WD='日月火水木金土';
+const md=d=>`${d.getMonth()+1}/${d.getDate()}（${WD[d.getDay()]}）`;
+const dateText=e=>e.dates.length?e.dates.map(pd).map(md).join('・'):e.when;
+const first=e=>e.dates.length?pd(e.dates[0]):null;
+const last=e=>e.dates.length?pd(e.dates[e.dates.length-1]):null;
+const days=e=>{const f=first(e);return f?Math.round((f-today)/864e5):null};
+const isPast=e=>{const l=last(e);return l?l<today:false};
+const isNow=e=>{const f=first(e),l=last(e);return f&&f<=today&&today<=l};
+const month=e=>pd(e.dates[0]).getMonth()+1;
+const GIFT_NOW=`<p class="gift"><a href="${SHOP}">ただいまオンラインショップのご注文でもノベルティ配布中</a></p>`;
+const cdText=e=>isNow(e)?'開催中！':isPast(e)?'Thank you!':days(e)!=null?`あと${days(e)}日`:'';
+
+let filter='all';
+
+const CLOUD=[[100,62,48],[160,50,46],[215,66,42],[232,112,40],[190,146,44],[125,148,46],[70,118,42],[62,78,34]];
+const heroArt=`<div class="art" role="img" aria-label="日本地図の前で寄りそう3匹のカピバラ。吹き出しに「遊びに来てほしいな〜」">
+ <img class="map" src="img/japan.png" alt="">
+ <img class="capy" src="img/capybaras.png" alt="">
+ <svg class="bub" viewBox="0 0 300 230" aria-hidden="true">
+  <g fill="#fff" stroke="#1d1d1d" stroke-width="7">${CLOUD.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}</g>
+  <g fill="#fff">${CLOUD.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}"/>`).join('')}<ellipse cx="150" cy="100" rx="92" ry="62"/></g>
+  <g fill="#fff" stroke="#1d1d1d" stroke-width="5"><ellipse cx="118" cy="204" rx="15" ry="11"/><ellipse cx="88" cy="218" rx="9" ry="7"/><ellipse cx="68" cy="225" rx="5" ry="4"/></g>
+  <text x="150" y="96" text-anchor="middle" font-size="30" fill="#5b2b1c" font-family="Zen Maru Gothic,sans-serif" font-weight="700" letter-spacing="3">遊びに来て</text>
+  <text x="150" y="140" text-anchor="middle" font-size="30" fill="#5b2b1c" font-family="Zen Maru Gothic,sans-serif" font-weight="700" letter-spacing="3">ほしいな〜</text>
+ </svg>
+</div>`;
+
+const card=e=>{const s=ST[e.status];
+ return `<a class="ev${isPast(e)?' past':''}" href="#ev-${e.id}">
+  <div><span class="tag ${s[1]}">${esc(s[0])}</span>${e.capy?'<span class="tag">カピバライベント</span>':''}</div>
+  <div class="date" style="margin-top:6px">${esc(dateText(e))}</div>
+  ${e.hours?`<div class="meta">${esc(e.hours)}</div>`:''}
+  <h3>${esc(e.name)}</h3>
+  <div class="meta">${esc(e.pref)}・${esc(e.venue)}${cdText(e)?`　<b style="color:var(--red)">${esc(cdText(e))}</b>`:''}</div></a>`};
+
+function list(){
+ const nx=CF.find(e=>e.dates.length&&!isPast(e));
+ const areas=[...new Set(CF.map(e=>e.area))];
+ const shown=CF.filter(e=>filter==='all'||e.area===filter);
+ const ms=[...new Set(shown.map(month))].sort((a,b)=>a-b);
+ return `<section class="band"><div class="wrap hero">
+  <div>
+   <h1>Capy-no 5周年<br>全国ツアー2027</h1>
+   <p class="lead">カピバラの革小物を持って、いろんなイベントに出店します！イベントをタップすると、会場・アクセス・当日のお品書きをご確認いただけます。</p>
+   ${nx?`<div class="next"><small>${isNow(nx)?'開催中のイベント':'次のイベント'}</small><div class="d">${esc(dateText(nx))}</div>
+    ${nx.hours?`<div style="font-weight:700">${esc(nx.hours)}</div>`:''}
+    <h3>${esc(nx.name)}</h3><div style="color:var(--sub)">${esc(nx.pref)}・${esc(nx.venue)}</div>
+    <div class="row"><span class="cd">${esc(cdText(nx))}</span><a class="btn solid" href="#ev-${nx.id}">くわしく見る</a></div>
+    ${isNow(nx)?`<div style="margin-top:14px">${GIFT_NOW}</div>`:''}</div>`:''}
+  </div>${heroArt}</div></section>
+ <section class="band route" id="schedule"><div class="wrap">
+  <h2>出展スケジュール</h2>
+  <div class="chips" role="group" aria-label="絞り込み">
+   ${[['all','すべて'],...areas.map(a=>[a,a])].map(([k,l])=>`<button class="chip" data-f="${esc(k)}" aria-pressed="${filter===k}">${esc(l)}</button>`).join('')}
+  </div>
+  ${PLAN.length?`<p class="plan">このほかに${esc(PLAN.join('、'))}などへの出展も検討中。確定したらSNS等でお知らせします。</p>`:''}
+  ${shown.length?ms.map(m=>`<div class="month"><div class="mlabel">${m}月<span>2027</span></div><div class="cards">${shown.filter(e=>month(e)===m).map(card).join('')}</div></div>`).join('')
+   :`<div class="empty"><p style="margin:0">このエリアの出展は、決まり次第お知らせします。</p></div>`}
+ </div></section>`}
+
+function detail(e){
+ const i=CF.indexOf(e),pv=CF[i-1],nx=CF[i+1],s=ST[e.status];
+ const q=encodeURIComponent(e.address||e.venue);
+ const mq=encodeURIComponent(e.venue);
+ const f=first(e),l=last(e);
+ const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
+ const gl=(a,b)=>`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.name+'（Capy-no出展）')}&dates=${a}/${b}&ctz=Asia/Tokyo&location=${q}&details=${encodeURIComponent('革とカピバラのCapy-no が出展します')}`;
+ const tm=(e.hours||'').match(/(\d{1,2}):(\d{2})\s*[〜~～-]\s*(\d{1,2}):(\d{2})/);
+ const hm=(h,m)=>`T${h.padStart(2,'0')}${m}00`;
+ const cals=!f?[]:tm?e.dates.map(s=>{const d=pd(s);return [e.dates.length>1?`${md(d)}を`:'',gl(ymd(d)+hm(tm[1],tm[2]),ymd(d)+hm(tm[3],tm[4]))]})
+  :[['',gl(ymd(f),ymd(new Date(l.getFullYear(),l.getMonth(),l.getDate()+1)))]];
+ const nv={...NOV_DEFAULT,...(e.nov||{})};
+ const its=e.items||ITEMS_DEFAULT;
+ const photo=(src,alt)=>src?`<img class="ph" src="${esc(src)}" alt="${esc(alt)}">`:`<div class="ph none">写真準備中</div>`;
+ return `<section class="band dhead"><div class="wrap">
+  <a class="back" href="#">← ツアー一覧へ</a>
+  <div><span class="tag ${s[1]}">${esc(s[0])}</span><span class="tag">${esc(e.area)}</span>${e.capy?'<span class="tag">カピバライベント</span>':''}</div>
+  <h1>${esc(e.name)}</h1>
+  <div class="big">${esc(dateText(e))}</div>
+  ${e.hours?`<div style="font-size:20px;font-weight:700">${esc(e.hours)}</div>`:''}
+  <div class="row">${cdText(e)?`<span class="cd">${esc(cdText(e))}</span>`:''}
+   ${cals.map(([lb,u])=>`<a class="btn" href="${esc(u)}">${esc(lb)}Googleカレンダーに追加</a>`).join('')}</div>
+ </div></section>
+ <section class="band"><div class="wrap one">
+   <div class="box"><h3>会場とアクセス</h3><dl>
+    <dt>会場</dt><dd>${esc(e.venue)}</dd>
+    ${e.address?`<dt>住所</dt><dd>${esc(e.address)}</dd>`:''}
+    <dt>日時</dt><dd>${esc(dateText(e))}${e.hours?` ${esc(e.hours)}`:''}</dd>
+    ${e.access?`<dt>アクセス</dt><dd>${esc(e.access)}</dd>`:''}
+    <dt>ブース</dt><dd>決まり次第お知らせします</dd></dl>
+    <div class="row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=${mq}">地図を開く</a></div></div>
+   <div class="box nov"><h3>来場者ノベルティ</h3>
+    ${photo(nv.img,nv.title||'ノベルティ')}
+    ${nv.title?`<p class="nt">${esc(nv.title)}</p>`:''}
+    ${nv.body?`<p style="margin:0 0 8px">${esc(nv.body)}</p>`:''}
+    ${nv.limit?`<p style="margin:0 0 8px;font-weight:700;color:var(--red)">先着 ${esc(nv.limit)} 点</p>`:''}
+    ${nv.reserve?`<ol class="steps">
+     <li><b>公式LINEを友だち追加</b><a class="btn solid" href="${LINE_URL}">LINEで友だち追加</a></li>
+     <li><b>「${esc(nv.kw)}」とメッセージを送信</b><button class="btn" data-copy="${esc(nv.kw)}">メッセージをコピー</button></li>
+    </ol><p class="note" style="margin:8px 0 0">先着のため、事前予約された方を優先します。</p>`:''}</div>
+   <div class="box"><h3>5周年の限定品</h3>
+    ${LIMITED_IMG?`<img class="lim" src="${esc(LIMITED_IMG)}" alt="5周年の限定品">`
+     :`<div class="lim soon"><span>準備中</span><small>5周年の限定品をただいま製作中です。お楽しみに！</small></div>`}</div>
+   <div class="box"><h3>${esc(e.name)} お品書き</h3>
+    <p style="margin:0">当日ブースに並ぶ予定の作品たち</p>
+    <div class="items">${its.slice(0,6).map(it=>{const inner=`${photo(it.img,it.name)}${it.tag?`<span class="tag ok">${esc(it.tag)}</span>`:''}<b>${esc(it.name)}</b>${SHOW_PRICE&&it.price?`<small>${esc(it.price)}</small>`:''}`;
+      return it.url?`<a href="${esc(SHOP+it.url)}">${inner}</a>`:`<div>${inner}</div>`}).join('')}</div>
+    <p style="margin:14px 0 0;font-weight:700">＋ まだまだあります</p>
+    <p style="margin:0">このページに載せきれなかった作品も当日ブースに並びます。ぜひ遊びに来てみてくださいね。</p></div>
+   <div class="box"><h3>行けないときは</h3>${isNow(e)?GIFT_NOW:''}
+    <p style="margin:0">イベント出展中は、オンラインショップでのご注文にもノベルティをプレゼントします。</p>
+    <div class="row"><a class="btn" href="${SHOP}">オンラインショップへ</a></div></div>
+ </div>
+ <div class="wrap pn">${pv?`<a href="#ev-${pv.id}"><small>← 前のイベント</small>${esc(pv.name)}</a>`:'<span></span>'}${nx?`<a href="#ev-${nx.id}"><small>次のイベント →</small>${esc(nx.name)}</a>`:'<span></span>'}</div>
+ </section>`}
+
+const app=document.getElementById('app');
+function render(){
+ const h=location.hash.slice(1);const e=h.startsWith('ev-')&&CF.find(x=>'ev-'+x.id===h);
+ app.innerHTML=e?detail(e):list();
+ document.title=e?`${e.name}｜革とカピバラのCapy-no 5周年ツアー2027`:'革とカピバラのCapy-no 5周年ツアー2027';
+}
+app.addEventListener('click',ev=>{
+ const cp=ev.target.closest('[data-copy]');
+ if(cp){const t=cp.dataset.copy;const done=m=>{cp.textContent=m;setTimeout(()=>cp.textContent='メッセージをコピー',2000)};
+  try{navigator.clipboard.writeText(t).then(()=>done('コピーしました'),()=>done('長押しでコピーしてください'))}catch(_){done('長押しでコピーしてください')}
+  return}
+ const c=ev.target.closest('.chip');if(c){filter=c.dataset.f;render();document.getElementById('schedule')?.scrollIntoView();return}});
+window.addEventListener('hashchange',()=>{render();window.scrollTo(0,0)});
+render();
+}
+</script>
+</body>
+</html>
