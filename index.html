@@ -140,11 +140,12 @@ const ITEMS_DEFAULT=[
  {name:'バッグチャーム'},{name:'キーホルダー'},{name:'キーケース',url:'items/93051988'}];
 const EV=[
  {id:'sakai',area:'関西',pref:'大阪府',name:'第4回 カピバラフェスティバラ？',dates:['2027-03-06','2027-03-07'],hours:'10:00〜17:00',venue:'堺・緑のミュージアム ハーベストの丘',address:'大阪府堺市南区鉢ヶ峯寺2405-1',access:'泉ヶ丘駅のバスターミナル6番乗り場から「ハーベストの丘」行き南海バスで約20分',status:'決定',capy:true,nov:{kw:'カピフェスノベルティ予約'}},
- {id:'okazaki',area:'東海',pref:'愛知県',name:'カピパラダイス2027',dates:['2027-03-20'],hours:'時間未定',note:'イベントは3/20（土）・3/21（日）の2日間開催。Capy-noの出店は3/20（土）のみです。',venue:'岡崎市動物総合センター Animo',address:'愛知県岡崎市欠町字大山田1番地',status:'決定',capy:true,nov:{kw:'カピパラダイスノベルティ予約'}}
+ {id:'okazaki',area:'東海',pref:'愛知県',name:'カピパラダイス2027',dates:['2027-03-20'],hours:'時間未定',note:'イベントは3/20（土）・3/21（日）の2日間開催。Capy-noの出店は3/20（土）のみです。',venue:'岡崎市動物総合センター Animo',address:'愛知県岡崎市欠町字大山田1番地',status:'決定',capy:true,nov:{kw:'カピパラダイスノベルティ予約'}},
+ {id:'okayama',area:'中国・四国',pref:'岡山県',name:'ハンドメイドフェスデザインマーケット2027',dates:['2027-09-19','2027-09-20'],hours:'19日 9:30〜16:00／20日 9:30〜17:00',hoursBy:['9:30〜16:00','9:30〜17:00'],venue:'コンベックス岡山',address:'岡山県岡山市北区大内田675',access:'JR中庄駅からタクシーで約10分',status:'決定',nov:{reserve:false,body:'内容は決まり次第お知らせします。'}}
 ];
 const ST={'決定':['出展決定','ok']};
 const CF=EV;
-const PLAN=['札幌','名古屋','神戸','横浜','福岡','岡山','東京','大阪'];
+const PLAN=['札幌','名古屋','神戸','福岡','東京','大阪'];
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
@@ -218,9 +219,9 @@ function detail(e){
  const f=first(e),l=last(e);
  const ymd=d=>`${d.getFullYear()}${String(d.getMonth()+1).padStart(2,'0')}${String(d.getDate()).padStart(2,'0')}`;
  const gl=(a,b)=>`https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(e.name+'（Capy-no出展）')}&dates=${a}/${b}&ctz=Asia/Tokyo&location=${q}&details=${encodeURIComponent('革とカピバラのCapy-no が出展します')}`;
- const tm=(e.hours||'').match(/(\d{1,2}):(\d{2})\s*[〜~～-]\s*(\d{1,2}):(\d{2})/);
+ const tms=e.dates.map((_,k)=>((e.hoursBy?e.hoursBy[k]:e.hours)||'').match(/(\d{1,2}):(\d{2})\s*[〜~～-]\s*(\d{1,2}):(\d{2})/));
  const hm=(h,m)=>`T${h.padStart(2,'0')}${m}00`;
- const cals=!f?[]:tm?e.dates.map(s=>{const d=pd(s);return [e.dates.length>1?`${md(d)}を`:'',gl(ymd(d)+hm(tm[1],tm[2]),ymd(d)+hm(tm[3],tm[4]))]})
+ const cals=!f?[]:tms.every(Boolean)?e.dates.map((s,k)=>{const d=pd(s),tm=tms[k];return [e.dates.length>1?`${md(d)}を`:'',gl(ymd(d)+hm(tm[1],tm[2]),ymd(d)+hm(tm[3],tm[4]))]})
   :[['',gl(ymd(f),ymd(new Date(l.getFullYear(),l.getMonth(),l.getDate()+1)))]];
  const nv={...NOV_DEFAULT,...(e.nov||{})};
  const its=e.items||ITEMS_DEFAULT;
